@@ -1,0 +1,26 @@
+# Backend
+hospital-backend/target/
+hospital-backend/.mvn/
+hospital-backend/mvnw
+hospital-backend/mvnw.cmd
+hospital-backend/.idea/
+hospital-backend/*.iml
+hospital-backend/.settings/
+hospital-backend/.classpath
+hospital-backend/.project
+
+# Frontend
+hospital-frontend/node_modules/
+hospital-frontend/dist/
+hospital-frontend/.vite/
+hospital-frontend/.env
+
+# Logs
+*.log
+nohup.out
+/tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
