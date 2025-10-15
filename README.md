@@ -329,3 +329,5 @@ docker exec -it hospital-mysql mysql -uroot -proot hospital
 
 This project is for educational purposes.
 
+# hospital-management-system-cicd
+# hospital-management-system-cicd
